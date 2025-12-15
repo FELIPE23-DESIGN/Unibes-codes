@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="StylePortifolio.css">
+    <link rel="stylesheet" href="StyleContatos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="imagem/favicon.ico">
+    <title>Contatos</title>
+
+</head>
+
+<body>
+
+    <header id="menu">
+
+        <a href="https://www.linkedin.com/in/felipe-guedes-3a5452270/">
+            <img class="logo" src="imagem/felipe.png"> </a>
+
+        <h1>Portifólio e Currículo</h1>
+
+        <h2>Felipe de Oliveira Guedes</h2>
+
+        <nav> <a class="link1" href="index.html"> Currículo </a>
+            <a class="link1" href="portifolio.html"> Portifólio </a>
+            <a class="link1" href="contatos.html"> Contatos </a>
+        </nav>
+
+    </header>
+
+    <div class="info01">
+        <h3> Informações Pessoais </h3>
+        Brasílo Del Porto - N° 33, Caieiras, São Paulo, Telefone: 11 99311-9223, E-mail: felipeguedes143@gmail.com,
+        Brasileiro e Solteiro
+    </div>
+
+
+    <main>
+
+        <form action="/submit" method="get" autocomplete="on">
+
+            <fieldset id="usuario">
+                <legend> Identificação do usuário </legend>
+                <p>
+                    <label for="">Nome:</label>
+                    <input type="text" id="name" size="50" maxlength="40" placeholder="Digite aqui seu nome completo"
+                        required autocomplete="on">
+                </p>
+                <p>
+                    <label for="">Senha:</label>
+                    <input type="password" id="password" size="20" maxlength="8" placeholder="Digite aqui sua senha"
+                        required autocomplete="on">
+                </p>
+                <p>
+                    <label for="">E-mail:</label>
+                    <input type="email" id="email" size="50" maxlength="30" placeholder="Digite aqui seu e-mail"
+                        required autocomplete="on">
+                </p>
+
+
+                <fieldset id="sexo">
+                    <legend>Sexo</legend>
+                    <p>
+                        <input type="radio" name="Sexo" id="cfemi"> <label for="Feminino"> Feminino </label>
+                    </p>
+                    <p>
+                        <input type="radio" name="Sexo" id="cmasc"> <label for="Masculino"> Masculino </label>
+                    </p>
+                    <p>
+                        <label for="name">Outro:</label>
+                        <input type="text" id="name" size="20" maxlength="20">
+                    </p>
+
+
+                </fieldset>
+
+                <p>
+                    <label for="">Data de nascimento:</label>
+                    <input type="date" id="date" size="20" maxlength="8" required autocomplete="on">
+                </p>
+                <p>
+            </fieldset>
+            <p>
+
+            <fieldset id="endereco">
+                <legend>Endereço do Usuário</legend>
+                <p>
+                    <label for="">Logradouro:</label>
+                    <input type="text" id="rua" size="50" maxlength="50"
+                        placeholder="Rua, Avenida ,Travessa, Alameda..." required autocomplete="on">
+                <p>
+                    <label for="">Número:</label>
+                    <input type="number" id="rua" size="5" min="0" max="99999" step="1" value="1" required
+                        autocomplete="on">
+                <p>
+                    <label for="">Estado:</label>
+                    <select name="estado" id="cestado">
+                        <option value="">--Selecione--</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+
+                    </select>
+                <p>
+                    <label for="">Cidade:</label>
+                    <input type="text" id="ccidade" size="15" maxlength="50" placeholder="Digite seu município" required
+                        autocomplete="on">  
+            </fieldset>
+            <fieldset id="mensagem">
+                <legend> Mensagem do usuário </legend>
+                <p>
+                    <label for=""> Mensagem: </label>
+                </p>
+                <p>
+                    <textarea name="msg" id="cmsg" cols="50" rows="10" placeholder="Digite aqui sua mensagem..."
+                        maxlength="1000"></textarea>
+                </p>
+
+
+
+            </fieldset>
+            <p>
+                <input type="button" value="Enviar" class="btn" name="enviar">
+                <input type="reset" value="Apagar" class="btn" name="apagar">
+            </p>
+
+        </form>
+
+
+
+
+    </main>
+
+
+    <footer>
+        Portifólio - 2025 Designer Felipe Guedes,(ง •_•)ง
+    </footer>
+</body>
+
+</html>

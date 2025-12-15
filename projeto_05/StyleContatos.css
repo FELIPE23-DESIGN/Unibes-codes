@@ -1,0 +1,50 @@
+form{
+    width:900px;
+    margin: auto 20rem auto 21rem;
+
+}
+fieldset{
+    border: 2.5px solid white;
+    margin: 30px;
+}
+fieldset#sexo{
+    width: 400px;
+    font: 1vw verdana;
+}
+legend{
+    font: 1rem verdana;
+    font-weight: 800;
+    color:beige;
+}
+.btn {
+
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+    font-family: "Michroma", sans-serif;
+    font-weight: 600;
+    display: flex;
+    padding: 1px 5rem;
+    transition: all 0.5s ease-out;
+    box-shadow: 1px 4px 5px rgb(0, 0, 0, 0.4)
+}
+
+.btn:hover {
+    background-color: rgba(44, 0, 165, 0.568);
+    color: #fff;
+}
+
+fieldset#usuario{
+    background:url("imagem/pessoausuario.png") no-repeat 95%;
+    background-size: 300px;
+}
+
+fieldset#endereco{
+    background:url("imagem/endereçousuario.png") no-repeat 95% center;
+    background-size: 200px;
+}
+fieldset#mensagem{
+    background:url("imagem/emailusuario.png") no-repeat 95%;
+    background-size: 200px;
+
+}

@@ -1,0 +1,186 @@
+body {
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(5, 108, 187, 1) 49%, rgba(0, 212, 255, 1) 100%);
+    ;
+    margin: 0;
+}
+
+#menu {
+    background: #2d2882;
+    background: linear-gradient(90deg, rgba(45, 40, 130, 1) 0%, rgba(16, 83, 156, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    margin-top: -32px;
+    height: 1600px;
+    width: 325px;
+    text-align: center;
+
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    margin-top: 50px;
+    border-radius: 50%;
+    border: 6px double #fff;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4)
+}
+
+h1,
+h2 {
+
+    font-family: "Michroma", sans-serif;
+    text-shadow: 3px 2px 3px rgb(0, 0, 0, 0.4)
+}
+
+.link1 {
+
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.5rem;
+    font-family: "Michroma", sans-serif;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0;
+    transition: all 0.5s ease-out;
+    box-shadow: 1px 4px 5px rgb(0, 0, 0, 0.4)
+}
+
+.link1:hover {
+    background-color: rgba(44, 0, 165, 0.568);
+    color: #fff
+}
+
+.logo:hover {
+
+    transform: scale(1.2);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+header {
+
+    float: left;
+}
+
+.info01 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 22rem;
+    border-radius: 1rem;
+    padding: 1.1rem;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.info02 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 1rem;
+    border-radius: 1rem;
+
+    padding: 1.1rem;
+    width: 300px;
+    height: 200px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.info03 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 1.1rem;
+    width: 300px;
+    height: 200px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.info04 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 1.1rem;
+    width: 300px;
+    height: 200px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.info05 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 1.1rem;
+    width: 300px;
+    height: 200px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.info06 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 1.1rem;
+    width: 300px;
+    height: 200px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.info07 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 1.1rem;
+    width: 300px;
+    height: 200px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+.info08 {
+
+    background: #3D8CF4;
+    background: linear-gradient(106deg, rgba(61, 140, 244, 1) 0%, rgba(61, 226, 244, 1) 50%, rgba(61, 159, 244, 1) 100%);
+    margin: 2rem 2rem 0.5rem 1rem;
+    border-radius: 1rem;
+    padding: 1.1rem;
+    width: 300px;
+    height: 200px;
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+}
+
+#conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+h3 {
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: "Michroma", sans-serif;
+    text-shadow: 3px 2px 3px rgb(0, 0, 0, 0.4)
+}
+
+p,
+li,
+summary {
+    font-family: "Michroma", sans-serif;
+}
+
+footer {
+    background: #00162b;
+    background: linear-gradient(106deg, rgba(0, 22, 43, 1) 0%, rgba(0, 115, 111, 1) 100%);
+    padding: 0.5rem;
+    clear: both;
+    text-align: center;
+    color: white;
+    font-size: 2rem;
+}
